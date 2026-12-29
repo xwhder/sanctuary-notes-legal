@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Sanctuary Notes</title>
+  <style>
+    :root { --red:#D9332B; --green:#1B7A41; --bg:#FFF8F5; --card:#FFFFFF; --ink:#231918; --muted:#5A4946; --line:#F0DFDA; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans SC",sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; }
+    main { max-width:820px; margin:36px auto; padding:0 20px 60px; }
+    .nav { margin-bottom:18px; font-size:14px; }
+    .nav a { color:var(--green); text-decoration:none; font-weight:600; margin-right:16px; }
+    article { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:38px 34px; box-shadow:0 12px 32px rgba(217,51,43,0.05); }
+    .badge { display:inline-block; background:#E5F7EB; color:var(--green); font-size:12px; font-weight:700; padding:4px 12px; border-radius:999px; margin-bottom:12px; }
+    h1 { margin:0 0 6px; font-size:28px; }
+    h2 { margin:28px 0 8px; font-size:18px; color:#1B7A41; border-bottom:1px solid var(--line); padding-bottom:4px; }
+    p, li { color:var(--muted); font-size:15px; }
+    ul { padding-left:20px; }
+    .meta { font-size:13.5px; color:#7B6763; margin-bottom:20px; }
+    .divider { border:0; border-top:1px dashed var(--line); margin:36px 0; }
+    code { background:#FFF1ED; color:#B3261E; padding:1px 6px; border-radius:5px; font-size:13px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="nav">
+      <a href="./index.html">&larr; Sanctuary Notes</a>
+      <a href="./terms.html">Terms &amp; Medical Disclaimer</a>
+    </div>
+    <article>
+      <div class="badge">Zero Data Collected &bull; Zero Tracking &bull; On-Device Only</div>
+      <h1>Privacy Policy</h1>
+      <div class="meta">
+        <strong>App:</strong> Sanctuary Notes (<code>com.sanctuarynotes.sanctuary_notes</code>)<br>
+        <strong>Effective Date:</strong> December 29, 2026<br>
+        <strong>Contact:</strong> <a href="mailto:aster2026forlives@gmail.com">aster2026forlives@gmail.com</a>
+      </div>
+
+      <p><strong>Sanctuary Notes</strong> is a 100% offline-first session recording and clinical documentation application designed for solo therapists, counselors, and privacy-regulated professionals. Protecting confidentiality is our foundational design principle.</p>
+
+      <h2>1. Zero Cloud Servers &amp; Zero Data Collection</h2>
+      <p>We do <strong>not</strong> operate cloud servers that receive user or client content, and we do <strong>not</strong> integrate third-party analytics, crash-reporting trackers, or advertising SDKs. We do <strong>not</strong> collect, transmit, store, sell, rent, or share:</p>
+      <ul>
+        <li>Audio recordings or imported audio files</li>
+        <li>Transcripts, speaker labels, clinical notes, or MSE observations</li>
+        <li>Client aliases, custom templates, or clinician profile details</li>
+        <li>Device identifiers, advertising IDs, location data, or usage telemetry</li>
+      </ul>
+
+      <h2>2. On-Device Storage &amp; Backup Protection</h2>
+      <p>All recordings, SQLite databases, custom templates, clinician profile fields, and salted SHA-256 lock PIN hashes remain strictly inside your device's application sandbox. Operating system cloud backups and external file-sharing exposure are disabled (<code>allowBackup="false"</code>, <code>fullBackupContent="false"</code>, <code>dataExtractionRules</code> excluding all domains, iOS <code>UIFileSharingEnabled=false</code>, and <code>isExcludedFromBackup=true</code>).</p>
+
+      <h2>3. Optional Model Downloads (HTTPS Only)</h2>
+      <p>Sanctuary Notes functions in Airplane Mode. Network access is used <strong>solely over encrypted HTTPS</strong> when you explicitly tap <strong>Download</strong> to fetch open-source speech recognition or language model weights directly from GitHub (<code>github.com/k2-fsa/sherpa-onnx</code>) or Hugging Face (<code>huggingface.co/unsloth</code>). Unencrypted HTTP traffic is blocked at the OS configuration level. No session data or personal identifiers are sent during downloads.</p>
+
+      <h2>4. Device Permissions</h2>
+      <ul>
+        <li><strong>Microphone &amp; Foreground Service (<code>RECORD_AUDIO</code>, <code>FOREGROUND_SERVICE_MICROPHONE</code>, <code>WAKE_LOCK</code>):</strong> Used strictly to record sessions offline and keep long 45–60 minute recordings alive when the screen turns off.</li>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Displays an ongoing indicator whenever the microphone is actively recording.</li>
+        <li><strong>Camera &amp; Photo Library:</strong> Used strictly for offline, on-device OCR scanning of blank or anonymized paper templates (via Google ML Kit). Images are never uploaded to our servers.</li>
+        <li><strong>Biometrics (Face ID / Fingerprint):</strong> Used strictly on-device via the OS biometric prompt to unlock the app.</li>
+      </ul>
+
+      <h2>5. Exports &amp; Sharing</h2>
+      <p>PDF, Word (<code>.docx</code>), and plain-text exports are generated locally on your device. Files leave Sanctuary Notes only when you explicitly choose a destination through your operating system's Share Sheet. Optional local anonymization masks common personal identifiers before export.</p>
+
+      <h2>6. Data Retention &amp; Deletion</h2>
+      <p>No user account is required or created. You have complete control over local data retention:</p>
+      <ul>
+        <li>Delete an original audio file while keeping its written clinical note.</li>
+        <li>Delete any individual session, transcript, and recording.</li>
+        <li>Use <strong>Settings &rarr; Delete All Local Data</strong> to immediately and permanently erase all sessions, recordings, custom templates, and clinician profile details.</li>
+        <li>Uninstalling the app removes all sandboxed app data from the device.</li>
+      </ul>
+
+      <h2>7. Children's Privacy</h2>
+      <p>Sanctuary Notes is intended solely for adult professionals (18+). It is not directed at children and does not knowingly collect any data from children.</p>
+
+      <h2>8. Changes &amp; Contact</h2>
+      <p>If this Privacy Policy is updated, the revised version will be posted at this URL with an updated Effective Date. Questions may be sent to <a href="mailto:aster2026forlives@gmail.com">aster2026forlives@gmail.com</a>.</p>
+
+      <hr class="divider">
+
+      <h1>隐私政策（简体中文摘要）</h1>
+      <p><strong>Sanctuary Notes</strong> 采用 100% 纯离线优先架构，不含任何第三方埋点、统计分析或广告 SDK。</p>
+      <ul>
+        <li><strong>零云端与零收集</strong>：我们不收集、上传、存储、出售或共享任何录音、逐字稿、病历、模板、执业信息或设备行为数据。</li>
+        <li><strong>仅存本机沙盒</strong>：所有数据仅存于设备本地沙盒，并已禁用系统云备份与文件共享暴露。</li>
+        <li><strong>按需 HTTPS 下载</strong>：仅在你主动点击「下载」开源语音/语言模型时，通过加密 HTTPS 连接 GitHub / Hugging Face 下载权重，请求不含任何会谈或身份信息。</li>
+        <li><strong>完全自主删除</strong>：随时可在应用内单独删除原音频、单条会谈，或在「设置 &rarr; 永久清空全部本机数据」中一键不可恢复地擦除全部本地数据。</li>
+        <li><strong>联系邮箱</strong>：<a href="mailto:aster2026forlives@gmail.com">aster2026forlives@gmail.com</a></li>
+      </ul>
+    </article>
+  </main>
+</body>
+</html>
